@@ -1,0 +1,274 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mouse",
+      "category": "Accessories",
+      "quantity": 25,
+      "price": 499,
+      "supplier": "TechSource",
+      "weeklySales": [5, 6, 7, 8, 6, 5, 9]
+    },
+    {
+      "id": 2,
+      "name": "Mouse Pad",
+      "category": "Accessories",
+      "quantity": 4,
+      "price": 199,
+      "supplier": "OfficeMart",
+      "weeklySales": [2, 3, 2, 4, 3, 2, 5]
+    },
+    {
+      "id": 3,
+      "name": "Mechanical Keyboard",
+      "category": "Accessories",
+      "quantity": 3,
+      "price": 2499,
+      "supplier": "KeyWorld",
+      "weeklySales": [6, 8, 7, 9, 10, 8, 11]
+    },
+    {
+      "id": 4,
+      "name": "Keyboard",
+      "category": "Accessories",
+      "quantity": 15,
+      "price": 899,
+      "supplier": "KeyWorld",
+      "weeklySales": [4, 5, 4, 6, 5, 4, 6]
+    },
+    {
+      "id": 5,
+      "name": "Monitor 24 Inch",
+      "category": "Display",
+      "quantity": 6,
+      "price": 10999,
+      "supplier": "ViewTech",
+      "weeklySales": [1, 2, 1, 3, 2, 1, 4]
+    },
+    {
+      "id": 6,
+      "name": "Monitor 27 Inch",
+      "category": "Display",
+      "quantity": 2,
+      "price": 15999,
+      "supplier": "ViewTech",
+      "weeklySales": [1, 1, 2, 2, 1, 2, 3]
+    },
+    {
+      "id": 7,
+      "name": "Laptop Stand",
+      "category": "Accessories",
+      "quantity": 18,
+      "price": 1299,
+      "supplier": "OfficeMart",
+      "weeklySales": [3, 4, 3, 5, 4, 3, 6]
+    },
+    {
+      "id": 8,
+      "name": "USB Cable",
+      "category": "Cables",
+      "quantity": 50,
+      "price": 299,
+      "supplier": "CableHub",
+      "weeklySales": [8, 9, 7, 10, 9, 8, 11]
+    },
+    {
+      "id": 9,
+      "name": "USB Type C Cable",
+      "category": "Cables",
+      "quantity": 5,
+      "price": 399,
+      "supplier": "CableHub",
+      "weeklySales": [6, 5, 6, 7, 6, 5, 8]
+    },
+    {
+      "id": 10,
+      "name": "HDMI Cable",
+      "category": "Cables",
+      "quantity": 12,
+      "price": 499,
+      "supplier": "CableHub",
+      "weeklySales": [3, 3, 4, 4, 5, 4, 6]
+    },
+    {
+      "id": 11,
+      "name": "Webcam HD",
+      "category": "Accessories",
+      "quantity": 7,
+      "price": 2199,
+      "supplier": "CamZone",
+      "weeklySales": [2, 3, 2, 3, 4, 3, 5]
+    },
+    {
+      "id": 12,
+      "name": "Webcam Full HD",
+      "category": "Accessories",
+      "quantity": 2,
+      "price": 3499,
+      "supplier": "CamZone",
+      "weeklySales": [1, 2, 2, 3, 2, 2, 4]
+    },
+    {
+      "id": 13,
+      "name": "External Hard Drive 1TB",
+      "category": "Storage",
+      "quantity": 9,
+      "price": 5499,
+      "supplier": "StoragePro",
+      "weeklySales": [2, 3, 3, 4, 3, 3, 5]
+    },
+    {
+      "id": 14,
+      "name": "External Hard Drive 2TB",
+      "category": "Storage",
+      "quantity": 3,
+      "price": 7499,
+      "supplier": "StoragePro",
+      "weeklySales": [1, 2, 1, 2, 2, 2, 3]
+    },
+    {
+      "id": 15,
+      "name": "SSD 512GB",
+      "category": "Storage",
+      "quantity": 11,
+      "price": 4999,
+      "supplier": "SpeedStore",
+      "weeklySales": [3, 4, 4, 5, 4, 4, 6]
+    },
+    {
+      "id": 16,
+      "name": "SSD 1TB",
+      "category": "Storage",
+      "quantity": 4,
+      "price": 8499,
+      "supplier": "SpeedStore",
+      "weeklySales": [2, 3, 3, 4, 3, 3, 5]
+    },
+    {
+      "id": 17,
+      "name": "Router",
+      "category": "Networking",
+      "quantity": 10,
+      "price": 1999,
+      "supplier": "NetGearPlus",
+      "weeklySales": [3, 4, 3, 4, 4, 3, 5]
+    },
+    {
+      "id": 18,
+      "name": "WiFi Extender",
+      "category": "Networking",
+      "quantity": 5,
+      "price": 2499,
+      "supplier": "NetGearPlus",
+      "weeklySales": [2, 2, 3, 3, 3, 2, 4]
+    },
+    {
+      "id": 19,
+      "name": "Bluetooth Speaker",
+      "category": "Audio",
+      "quantity": 14,
+      "price": 2999,
+      "supplier": "SoundWave",
+      "weeklySales": [4, 5, 4, 6, 5, 4, 7]
+    },
+    {
+      "id": 20,
+      "name": "Headphones Wired",
+      "category": "Audio",
+      "quantity": 22,
+      "price": 999,
+      "supplier": "SoundWave",
+      "weeklySales": [5, 6, 5, 7, 6, 5, 8]
+    },
+    {
+      "id": 21,
+      "name": "Headphones Wireless",
+      "category": "Audio",
+      "quantity": 3,
+      "price": 3999,
+      "supplier": "SoundWave",
+      "weeklySales": [2, 3, 3, 4, 3, 3, 5]
+    },
+    {
+      "id": 22,
+      "name": "Smartphone Stand",
+      "category": "Accessories",
+      "quantity": 30,
+      "price": 299,
+      "supplier": "OfficeMart",
+      "weeklySales": [6, 7, 6, 8, 7, 6, 9]
+    },
+    {
+      "id": 23,
+      "name": "Power Bank 10000mAh",
+      "category": "Power",
+      "quantity": 8,
+      "price": 1299,
+      "supplier": "PowerPlus",
+      "weeklySales": [3, 4, 4, 5, 4, 4, 6]
+    },
+    {
+      "id": 24,
+      "name": "Power Bank 20000mAh",
+      "category": "Power",
+      "quantity": 2,
+      "price": 2299,
+      "supplier": "PowerPlus",
+      "weeklySales": [2, 2, 3, 3, 3, 2, 4]
+    },
+    {
+      "id": 25,
+      "name": "Printer Ink Black",
+      "category": "Office",
+      "quantity": 6,
+      "price": 899,
+      "supplier": "PrintCare",
+      "weeklySales": [1, 2, 2, 3, 2, 2, 4]
+    },
+    {
+      "id": 26,
+      "name": "Printer Ink Color",
+      "category": "Office",
+      "quantity": 4,
+      "price": 1299,
+      "supplier": "PrintCare",
+      "weeklySales": [1, 2, 1, 2, 2, 2, 3]
+    },
+    {
+      "id": 27,
+      "name": "Office Chair",
+      "category": "Furniture",
+      "quantity": 5,
+      "price": 7999,
+      "supplier": "FurniCo",
+      "weeklySales": [1, 1, 2, 2, 2, 2, 3]
+    },
+    {
+      "id": 28,
+      "name": "Office Desk",
+      "category": "Furniture",
+      "quantity": 2,
+      "price": 11999,
+      "supplier": "FurniCo",
+      "weeklySales": [1, 1, 1, 2, 1, 1, 2]
+    },
+    {
+      "id": 29,
+      "name": "Surge Protector",
+      "category": "Power",
+      "quantity": 17,
+      "price": 699,
+      "supplier": "PowerPlus",
+      "weeklySales": [3, 4, 3, 4, 4, 3, 5]
+    },
+    {
+      "id": 30,
+      "name": "Extension Board",
+      "category": "Power",
+      "quantity": 9,
+      "price": 499,
+      "supplier": "PowerPlus",
+      "weeklySales": [2, 3, 3, 4, 3, 3, 5]
+    }
+  ]
+}
